@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 200px;
+            padding: 6px;
+            margin: 5px 0 12px 0;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 6px 12px;
+            margin: 8px 5px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:first-of-type {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        button:last-of-type {
+            background-color: #ddd;
+        }
+
+        h4 {
+            margin-top: 15px;
+        }
+
+        #bmi-output {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        #message {
+            font-size: 16px;
+        }
+
+        .fullbox {
+
+            width: 500px;
+            border-style: solid;
+            box-shadow: 0px 0px 10px black;
+            display: flex;
+            justify-content: center;
+           
+          
+        }
+
+        .f1 {
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+         
+
+        }
+
+        .bor {
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 800px;
+
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+    <div class="bor">
+        <div class="fullbox">
+            <div class="f1">
+                <h2>BMI Calculator - Javascript</h2>
+
+                <label for="weight">Weight (kg)</label>
+
+                <input id='weight' type="numbers"><br />
+
+                <label for="weight">Height (m)</label>
+
+                <input id="height" type="numbers"><br />
+
+                <button onclick='calculateBmi()'>Submit</button>
+
+                <button onclick='reload()'>Clear</button>
+
+                <h4 id='heading'></h4>
+
+                <p id='bmi-output'></p>
+
+                <p id='message'></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+</body>
+
+</html>
